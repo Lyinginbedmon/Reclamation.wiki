@@ -1,0 +1,1 @@
+Decay Functions control what happens to a block and its immediate surroundings when a decay entry is applied to it. In most cases, this is converting it to a different block, but a wide variety of other functions are available.
