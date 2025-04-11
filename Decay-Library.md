@@ -4,22 +4,54 @@ The decay library holds all information provided by the current datapack about w
 
 Decay entries all contain the following information in their JSON file:
 
-* base_chance
+## `name` (optional)
 
-A value between 0 and 1 representing the likelihood that a given block will be affected by this entry when it receives a decay update
+A purely-descriptive name for ease of user-comprehension, usually also the file name.
 
-* catalysts (optional)
+## `chance` (optional)
 
-A definition of the effect of nearby blocks on the likelihood of this entry applying, including the range away from the initial block to look ("range"), the maximum number of applicable blocks that can contribute to the likelihood ("cap"), and a block predicate ("target") describing which blocks count towards that limit. If a given block has no catalysts nearby, it will always have at least 10% of the normal likelihood defined by base_chance.
+This section determines the likelihood of a valid decay entry being acted upon from a given decay event, whether natural or artificial. If it is left unspecified, the chance is treated as 100%.
 
-* conditions
+### `base_chance` (optional)
 
-A set of one or more decay conditions.
+A value between 0 and 1, which generally represents the minimum chance that the block will decay. If absent, the base chance is treated as 1 (100%)
 
-* functions
+### `modifier(s)` (optional)
 
-A set of one or more decay functions.
+A set of one or more chance modifiers that can affect the overall chance of decay, both positively (for conditions that make decay more likely) or negatively (for conditions that inhibit decay).
 
-* name (optional)
+Each modifier has the following information:
 
-A purely-descriptive name for ease of user-comprehension.
+* `amount`
+
+A number that is added to the base chance according to the operation
+
+* `operation`
+
+One of three options: add_value, add_multiplied_base, add_multiplied_total. These function identically to vanilla attribute modifiers.
+
+* `multiplier`
+
+A calculator that looks for nearby blocks according to a predicate, converts the tally into either a percentage of a maximum count or a flat value, and raises it to a given power. This then affects the overall value of this modifier when applied to the decay chance. This is frequently used to elevate the decay chance based on factors such as the presence of blocks nearby that this block decays into (like iron into exposed iron when there are more rusted blocks in the vicinity).
+
+Multipliers are extremely versatile, with a wide variety of optional variables.
+* `minimum` - The lowest value the multiplier can return, usually 0
+* `maximum` - The highest value the multiplier can return, usually 1
+* `result` - An overriding value that is always returned by the multiplier regardless of any other details
+* `use_tally_as` - Either flat_value or percent_of_capacity
+* `power` - The power the result is raised to, usually 1 for linear calculations (1, 2, 3, etc.) but can be adjusted for more specific results
+* `search` - A search function for identifying relevant blocks in the vicinity
+* * `capacity` - How many valid blocks the search can find at most, also used by `use_tally_as` when set to percent_of_capacity, defaults to 10
+* * `range` - How far away from the original block (in all directions) the function should look, defaults to 4
+* * `area` - A 3D vector version of `range`, allowing the function to only search vertically or horizontally or any variation inbetween
+* * `looking_for` - A standard block predicate and the only mandatory value within the search function
+
+## `condition(s)` (optional)
+
+A set of one or more decay conditions. In order for a decay entry to be valid for a given block, all of the conditions must be met. Conditions can be grouped together using the `and` and `or` conditions, inverted to fail when they would succeed (and vice-versa), and given descriptive names for readability.
+
+If unspecified, every block is treated as valid regardless its context or circumstances.
+
+## `function(s)` (optional)
+
+A set of one or more decay functions. These are applied to a given block in order, which can result in different effects depending on how they are ordered. For instance, the Fall function will prevent later functions from operating if it successfully makes the block fall, unless it was already on the ground.
