@@ -16,8 +16,8 @@ One or more block tags, such as `#minecraft:stone`.
 
 * `property` or `properties`
 
-One or more string values referring to the names of different block properties.
+One or more string values referring to the names of different block properties, all of which must be present for a given block to pass the check.
 
 * `value(s)`
 
-One or more sets of property names and their corresponding values (such as `{ waterlogged: true }`), all entries of which must be present and identical in a given block to pass the check.
+One or more sets of property names and their corresponding values (such as `{ waterlogged: true }`). All entries of at least one entry must be present and identical in a given block to pass the check.
