@@ -44,7 +44,7 @@ Multipliers are extremely versatile, with a wide variety of optional variables.
 * * `capacity` - How many valid blocks the search can find at most, also used by `use_tally_as` when set to percent_of_capacity, defaults to 10
 * * `range` - How far away from the original block (in all directions) the function should look, defaults to 4
 * * `area` - A 3D vector version of `range`, allowing the function to only search vertically or horizontally or any variation inbetween
-* * `looking_for` - A standard block predicate and the only mandatory value within the search function
+* * `looking_for` - A standard [block predicate](https://github.com/Lyinginbedmon/Reclamation/wiki/Block-Predicates) and the only mandatory value within the search function
 
 ## `condition(s)`
 
