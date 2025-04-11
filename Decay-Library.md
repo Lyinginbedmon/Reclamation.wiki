@@ -48,10 +48,10 @@ Multipliers are extremely versatile, with a wide variety of optional variables.
 
 ## `condition(s)`
 
-A set of one or more decay conditions. In order for a decay entry to be valid for a given block, all of the conditions must be met. Conditions can be grouped together using the `and` and `or` conditions, inverted to fail when they would succeed (and vice-versa), and given descriptive names for readability.
+A set of one or more [decay conditions](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Conditions). In order for a decay entry to be valid for a given block, all of the conditions must be met. Conditions can be grouped together using the `and` and `or` conditions, inverted to fail when they would succeed (and vice-versa), and given descriptive names for readability.
 
 If unspecified, every block is treated as valid regardless its context or circumstances.
 
 ## `function(s)`
 
-A set of one or more decay functions. These are applied to a given block in order, which can result in different effects depending on how they are ordered. For instance, the Fall function will prevent later functions from operating if it successfully makes the block fall, unless it was already on the ground.
+A set of one or more [decay functions](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Functions). These are applied to a given block in order, which can result in different effects depending on how they are ordered. For instance, the Fall function will prevent later functions from operating if it successfully makes the block fall, unless it was already on the ground.
