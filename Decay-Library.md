@@ -2,21 +2,21 @@ The decay library holds all information provided by the current datapack about w
 
 # Decay Entry
 
-Decay entries all contain the following information in their JSON file:
+Decay entries all contain the following information in their JSON file, with all elements being optional unless specified otherwise:
 
-## `name` (optional)
+## `name`
 
 A purely-descriptive name for ease of user-comprehension, usually also the file name.
 
-## `chance` (optional)
+## `chance`
 
 This section determines the likelihood of a valid decay entry being acted upon from a given decay event, whether natural or artificial. If it is left unspecified, the chance is treated as 100%.
 
-### `base_chance` (optional)
+### `base_chance`
 
 A value between 0 and 1, which generally represents the minimum chance that the block will decay. If absent, the base chance is treated as 1 (100%)
 
-### `modifier(s)` (optional)
+### `modifier(s)`
 
 A set of one or more chance modifiers that can affect the overall chance of decay, both positively (for conditions that make decay more likely) or negatively (for conditions that inhibit decay).
 
@@ -46,12 +46,12 @@ Multipliers are extremely versatile, with a wide variety of optional variables.
 * * `area` - A 3D vector version of `range`, allowing the function to only search vertically or horizontally or any variation inbetween
 * * `looking_for` - A standard block predicate and the only mandatory value within the search function
 
-## `condition(s)` (optional)
+## `condition(s)`
 
 A set of one or more decay conditions. In order for a decay entry to be valid for a given block, all of the conditions must be met. Conditions can be grouped together using the `and` and `or` conditions, inverted to fail when they would succeed (and vice-versa), and given descriptive names for readability.
 
 If unspecified, every block is treated as valid regardless its context or circumstances.
 
-## `function(s)` (optional)
+## `function(s)`
 
 A set of one or more decay functions. These are applied to a given block in order, which can result in different effects depending on how they are ordered. For instance, the Fall function will prevent later functions from operating if it successfully makes the block fall, unless it was already on the ground.
