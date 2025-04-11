@@ -1,0 +1,1 @@
+Conditions are used to test if a given decay entry can be applied to a given block. This does not need to be representative of what functions will be applied to the block, and can simply be used to more-tightly constrain what blocks are affected, such as to ensure only iron blocks become rusted iron blocks.
