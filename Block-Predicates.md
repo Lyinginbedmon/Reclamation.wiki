@@ -2,7 +2,7 @@ A block predicate is a flexible data object used in multiple places throughout R
 
 All values in a block predicate are optional, with a completely blank predicate returning false regardless of the block it is given. All values support either a singular entry or a set, and will validate if the given block meets all given criteria. Note that if more than one value is provided for any variable, such as multiple distinct blocks, the tested block only needs to match with one entry.
 
-Where an entry name is given as singular or plural, the singular version refers to a single entry, whereas the plural refers to a set of entries, bounded with square brackets ("[" and "]") and separated with a comma, eg `"blocks": ["minecraft:stone","mincraft:cobblestone"]` versus `"block": "minecraft:stone"`.
+Where an entry name is given as singular or plural, the singular version refers to a single entry, whereas the plural refers to a set of entries, bounded with square brackets (`[]`) and separated with a comma, eg `"blocks": ["minecraft:stone","mincraft:cobblestone"]` versus `"block": "minecraft:stone"`.
 
 ## `block(s)`
 
