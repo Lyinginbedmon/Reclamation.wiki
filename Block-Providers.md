@@ -1,4 +1,4 @@
-Block providers, like [block predicates], are a reusable data structure for specifying information that different parts of Reclamation use to determine what block(s) to place during the decay process. Just as with block predicates, block providers have a variety of optional values that can be left out of their definitions in JSON files if not needed.
+Block providers, like [block predicates](https://github.com/Lyinginbedmon/Reclamation/wiki/Block-Predicates), are a reusable data structure for specifying information that different parts of Reclamation use to determine what block(s) to place during the decay process. Just as with block predicates, block providers have a variety of optional values that can be left out of their definitions in JSON files if not needed.
 
 When more than one option is provided, composed of any combination of blocks or block states, the provider will choose one at random when requested.
 
