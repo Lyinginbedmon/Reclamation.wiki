@@ -8,4 +8,4 @@ One or more block IDs, such as `minecraft:stone` or `{"minecraft:stone", "minecr
 
 ## `state(s)`
 
-One or more blockstate definitions, such as `{"Name": "minecraft:stone_brick_slab", "Properties": { "type": "top" }}`. Entries in this value are given to other systems as the specific blockstate described.
+One or more blockstate definitions, such as `{"Name": "minecraft:stone_brick_slab", "Properties": { "type": "top", "waterlogged": "false" }}`. Entries in this value are given to other systems as the specific blockstate described.
