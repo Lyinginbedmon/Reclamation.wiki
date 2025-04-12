@@ -2,6 +2,8 @@ Conditions are used to test if a given decay entry can be applied to a given blo
 
 In addition to being representable by either their id or a complete object, just like [decay functions](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Functions), decay conditions can also optionally be given a `inverted` value to reverse their logic (making them succeed whenever their criteria are not met, as opposed to when they are). For instance `{"id":"reclamation:air_above","inverted":"true"}` would only succeed if there was no empty space above the affected block.
 
+For ease of comprehension, individual conditions can also be given a `name` value. This is purely cosmetic.
+
 # Available Conditions
 
 ## or
