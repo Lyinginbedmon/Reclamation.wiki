@@ -63,7 +63,7 @@ Places one or more blocks supplied by a [block provider](https://github.com/Lyin
 
 Extremely configurable, this function can accept a `count` number to limit how many blocks are placed, and a true/false `ignore_contents` value to place blocks in positions they ordinarily wouldn't allow.
 
-Additionally, its products can be described in the `sprouted` value with a single `growth` block provider, a set of directions in `face` will change where the function attempts to place things (such as `"face": ["up"]` for most flowers), and a `growth_by_face` object containing individual block providers per direction can be provided for extreme precision control. If `growth_by_face` is provided, the function will only attempt to place blocks in directions from the object (ie. if a provider is not included for the North direction, it will not place anything North of the affected block).
+Additionally, its products can be described in the `sprouted` value with a single `growth` block provider, a set of directions in `face` will change where the function attempts to place things (such as `"face": ["up"]` for most flowers), and a `growth_by_face` object containing individual block providers per direction (such as `"up": {"block": "minecraft:poppy"}`) can be provided for extreme precision control. If `growth_by_face` is provided, the function will only attempt to place blocks in directions from the object (ie. if a provider is not included for the North direction, it will not place anything North of the affected block).
 
 ## to_air
 
