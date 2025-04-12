@@ -4,7 +4,7 @@ When more than one option is provided, composed of any combination of blocks or 
 
 ## `block(s)`
 
-One or more block IDs, such as `minecraft:stone` or `{"minecraft:stone", "minecraft:cobblestone"}`. Entries in this value are given to other systems as their default blockstate, so it is best used for blocks that are largely static, like most blocks placed during world generation (stone, grass, etc.) instead of more complex blocks like stairs and chests.
+One or more block IDs, such as `minecraft:stone` or `["minecraft:stone", "minecraft:cobblestone"]`. Entries in this value are given to other systems as their default blockstate, so it is best used for blocks that are largely static, like most blocks placed during world generation (stone, grass, etc.) instead of more complex blocks like stairs and chests.
 
 ## `state(s)`
 
