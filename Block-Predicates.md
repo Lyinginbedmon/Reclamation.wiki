@@ -20,7 +20,7 @@ One or more block tags, such as `#minecraft:stone`.
 
 * `property` or `properties`
 
-One or more string values referring to the names of different block properties, all of which must be present for a given block to pass the check.
+One or more string values referring to the names of different block properties, all of which must be present for a given block to pass the check. This type of value is typically only used when `block` or `state` is not in use.
 
 * `value(s)`
 
