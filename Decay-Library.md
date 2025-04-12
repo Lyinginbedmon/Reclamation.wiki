@@ -38,7 +38,7 @@ Multipliers are extremely versatile, with a wide variety of optional variables.
 * `minimum` - The lowest value the multiplier can return, usually 0
 * `maximum` - The highest value the multiplier can return, usually 1
 * `result` - An overriding value that is always returned by the multiplier regardless of any other details
-* `use_tally_as` - Either flat_value or percent_of_capacity
+* `use_tally_as` - Either flat_value (to use the tally itself) or percent_of_capacity (to use the tally as a percent of the search function's capacity)
 * `power` - The power the result is raised to, usually 1 for linear calculations (1, 2, 3, etc.) but can be adjusted for more specific results
 * `search` - A search function for identifying relevant blocks in the vicinity
 * * `capacity` - How many valid blocks the search can find at most, also used by `use_tally_as` when set to percent_of_capacity, defaults to 10
