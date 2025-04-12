@@ -1,6 +1,8 @@
 A block predicate is a flexible data object used in multiple places throughout Reclamation to define what blocks are valid for different checks.
 
-All values in a block predicate are optional, with a completely blank predicate returning false regardless of the block it is given. All values support either a singular entry or a set, and will validate if the given block meets any one criteria. For instance, specifying a block and a value will validate true if the given block only has the value.
+All values in a block predicate are optional, with a completely blank predicate returning false regardless of the block it is given. All values support either a singular entry or a set, and will validate if the given block meets all given criteria. Note that if more than one value is provided for any variable, such as multiple distinct blocks, the tested block only needs to match with one entry.
+
+Where an entry name is given as singular or plural, the singular version refers to a single entry, whereas the plural refers to a set of entries, bounded with square brackets ("[" and "]") and separated with a comma, eg `"blocks": ["minecraft:stone","mincraft:cobble"]` versus `"block": "minecraft:stone"`.
 
 * `block(s)`
 
@@ -8,7 +10,9 @@ One or more block IDs (such as `minecraft:stone` or `reclamation:cracked_stone_b
 
 * `state(s)`
 
-One or more block state structures, including the block ID and all values in its properties (waterlogged, facing, age, etc.)
+One or more block state structures, including the block ID and all values in its properties (waterlogged, facing, age, etc.). For example, the default state of a brick stairs block would be `{"Name": "minecraft:brick_stairs", "Properties":{ "facing": "north", "half": "bottom", "shape": "straight", "waterlogged": "false"} }`
+
+Since most use-cases don't require matching every single property of a block state, it is usually more expedient to use the block in `block` and then specify the necessary properties and values in `value`.
 
 * `tag(s)`
 
@@ -20,4 +24,4 @@ One or more string values referring to the names of different block properties, 
 
 * `value(s)`
 
-One or more sets of property names and their corresponding values (such as `{ waterlogged: true }`). All entries of at least one entry must be present and identical in a given block to pass the check.
+One or more sets of property names and their corresponding values (such as `{ waterlogged: true }`). All entries of at least one entry must be present and identical to those of the given block to pass the check.
