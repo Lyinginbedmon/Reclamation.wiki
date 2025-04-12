@@ -59,7 +59,7 @@ Succeeds if the area directly above the block has unobstructed sky view, similar
 * `at_least`
 * `faces`
 
-Similar to `exposed`, Succeeds if enough neighbouring blocks are non-replaceable and have a full solid face towards the affected block, like a torch on a wall.
+Similar to `exposed`, succeeds if enough neighbouring blocks are non-replaceable and have a full solid face towards the affected block, like a torch on a wall.
 
 ## unsupported
 * `at_least`
