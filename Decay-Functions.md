@@ -61,7 +61,9 @@ Nudges the block in a random horizontal direction, provided there is an adjacent
 
 Places one or more blocks supplied by a [block provider](https://github.com/Lyinginbedmon/Reclamation/wiki/Block-Providers) in available spaces adjacent to the affected block.
 
-Extremely configurable, this function can accept a `count` number to limit how many blocks are placed, and a true/false `ignore_contents` value to place blocks in positions they ordinarily wouldn't allow. Additionally, its products can be described in the `sprouted` value either with a single `growth` block provider, a set of directions in `face` to change where the function attempts to place things (such as `"face": ["up"]` for most flowers), and a `growth_by_face` object containing individual block providers per direction for extreme precision control. If `growth_by_face` is provided, the function will only attempt to place blocks in directions from the object (ie. if a provider is not included for the North direction, it will not place anything North of the affected block).
+Extremely configurable, this function can accept a `count` number to limit how many blocks are placed, and a true/false `ignore_contents` value to place blocks in positions they ordinarily wouldn't allow.
+
+Additionally, its products can be described in the `sprouted` value with a single `growth` block provider, a set of directions in `face` will change where the function attempts to place things (such as `"face": ["up"]` for most flowers), and a `growth_by_face` object containing individual block providers per direction can be provided for extreme precision control. If `growth_by_face` is provided, the function will only attempt to place blocks in directions from the object (ie. if a provider is not included for the North direction, it will not place anything North of the affected block).
 
 ## to_air
 
