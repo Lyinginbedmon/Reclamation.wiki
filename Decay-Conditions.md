@@ -43,7 +43,7 @@ Succeeds if there is currently rain on top of the block, including with respect 
 ## is_block
 * all values available to [block predicates](https://github.com/Lyinginbedmon/Reclamation/wiki/Block-Predicates)
 
-Succeeds if the affected block meets the criteria of the block predicate.
+Succeeds if the affected block meets the criteria of the block predicate. This is usually the first condition in any given [decay entry](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Library#decay-entry), as it is used to specify the block(s) that the decay entry affects.
 
 ## on_ground
 
