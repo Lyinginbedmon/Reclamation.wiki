@@ -24,4 +24,4 @@ One or more string values referring to the names of different block properties, 
 
 ## `value(s)`
 
-One or more sets of property names and their corresponding values, such as `{"waterlogged":"true"}`. All entries of at least one entry must be present and identical to those of the given block to pass the check.
+One or more sets of property names and their corresponding values, such as `{"waterlogged":"true"}`. All entries of at least one set of values must be present and identical to those of the given block to pass the check.
