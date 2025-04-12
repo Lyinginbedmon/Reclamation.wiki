@@ -22,15 +22,15 @@ A set of one or more chance modifiers that can affect the overall chance of deca
 
 Each modifier has the following information:
 
-* `amount`
+#### `amount`
 
 A number that is added to the base chance according to the operation
 
-* `operation`
+#### `operation`
 
 One of three options: add_value, add_multiplied_base, add_multiplied_total. These function identically to vanilla attribute modifiers.
 
-* `multiplier`
+#### `multiplier`
 
 A calculator that looks for nearby blocks according to a predicate, converts the tally into either a percentage of a maximum count or a flat value, and raises it to a given power. This then affects the overall value of this modifier when applied to the decay chance. This is frequently used to elevate the decay chance based on factors such as the presence of blocks nearby that this block decays into (like iron into exposed iron when there are more rusted blocks in the vicinity).
 
