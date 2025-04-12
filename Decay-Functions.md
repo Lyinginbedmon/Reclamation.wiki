@@ -46,6 +46,9 @@ Waterlogs the block if it can be waterlogged.
 Similar to `cycle_blockstate_value`, but randomises the given properties instead of changing their values logically. This can be used to make non-uniform changes after using `convert` rather than providing it with every potential blockstate of the same block.
 
 ## set_blockstate_value
+* `properties`
+
+Sets all available values in the affected block to those given in the `properties` object (such as `{ "waterlogged": "true" }`).
 
 ## shuffle
 
