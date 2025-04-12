@@ -14,7 +14,7 @@ Contains a set of other decay conditions in `set` and succeeds if any of them su
 ## and
 * `set`
 
-Identical to `or`, but only succeeds if all of its enclosed conditions succeeds.
+Identical to `or`, but only succeeds if all of its enclosed conditions succeed.
 
 ## adjacent_to
 * `at_least`
