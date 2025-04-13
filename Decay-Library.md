@@ -1,5 +1,7 @@
 The decay library holds all information provided by the current datapack about when certain blocks in the world should decay, how often, and what happens when they do. The library is composed of individual decay entries, with multiple entries able to refer to the same kinds of block, which are stored inside individual JSON files in the datapack.
 
+For demonstration of how to organise a decay library in your datapack, refer to the [default entries supplied by the mod](https://github.com/Lyinginbedmon/Reclamation/tree/main/fabric/src/main/generated/data/reclamation).
+
 # Decay Entry
 
 Decay entries all contain the following information in their JSON file, with all elements being optional unless specified otherwise:
