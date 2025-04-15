@@ -16,10 +16,15 @@ This subcommand manages how far away from any given player a natural decay updat
 This subcommand manages whether or not natural decay updates can happen within the boundaries of the Overworld spawn radius. Its value is true by default.
 
 # Decay
-## `/reclamation chance [block position] [optional: decay entry]`
+## `/reclamation chance`
+* `/reclamation chance [block position]`
+* `/reclamation chance [block position] [decay entry]`
 
 This subcommand calculates the chance of a block decaying. It can optionally return the chance of it decaying by a specific decay entry in the library or its chances across all applicable entries.
 
-## `/reclamation decay [block position 1] [optional: block position 2] [optional: decay entry]`
+## `/reclamation decay`
+* `/reclamation decay [block position]`
+* `/reclamation decay [block position 1] [block position 2]`
+* `/reclamation decay [block position 1] [block position 2] [decay entry]`
 
 This subcommand artificially decays the given block position or region bounded by two block position, and can also apply one specific decay entry to the region. This can be useful for testing a work-in-progress datapack or adding some visual flair to a Creative build.
