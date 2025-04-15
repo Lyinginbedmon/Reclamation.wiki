@@ -20,7 +20,7 @@ This subcommand manages whether or not natural decay updates can happen within t
 * `/reclamation chance [block position]`
 * `/reclamation chance [block position] [decay entry]`
 
-This subcommand calculates the chance of a block decaying. It can optionally return the chance of it decaying by a specific decay entry in the library or its chances across all applicable entries.
+This subcommand calculates the chance of a block decaying. It can optionally return the chance of it decaying by a specific [decay entry in the library](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Library) or its chances across all applicable entries.
 
 ## `/reclamation decay`
 * `/reclamation decay [block position]`
