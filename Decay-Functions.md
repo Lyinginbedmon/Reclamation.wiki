@@ -36,14 +36,18 @@ Spawns a falling block entity below the block if it is possible to do so. The bl
 
 If there is space to fall through below the block, this function causes it to turn into a falling block entity and fall. If this function succeeds at doing so, all later functions are prevented from firing (because the decay system no longer knows where the block is).
 
-## hydrate
+## macro
+* `macro(s)`
+* `randomise`
 
-Waterlogs the block if it can be waterlogged.
+Applies the given macro to the block if possible. If multiple macros are provided, applies the first valid macro from the list. If `randomise` is set to true, also randomises the order of the macro list before testing.
 
 ## randomise_blockstate_value
 * `properties`
 
 Similar to `cycle_blockstate_value`, but randomises the given properties instead of changing their values logically. This can be used to make non-uniform changes after using `convert` rather than providing it with every potential blockstate of the same block.
+
+For greater control, the properties can be provided as either a list (eg. `"properties":["type","waterlogged"]`) or with a set of discrete values to choose from (eg. `"properties":[{"name":"type","values":["bottom","top"]},"waterlogged"]`). This is especially useful for blocks with complex non-binary (true or false) properties such as stairs or slabs.
 
 ## set_blockstate_value
 * `properties`
@@ -71,3 +75,7 @@ Additionally, its products can be described in the `sprouted` value with a singl
 ## to_air
 
 Replaces the block with air, functionally causing it to vanish.
+
+## waterlog
+
+Waterlogs the block if it can be waterlogged.
