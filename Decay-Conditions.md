@@ -31,7 +31,7 @@ Succeeds if there is air or a replaceable block (such as short grass or glow lic
 * `operation`
 * `threshold`
 
-Succeeds if the number of blocks without a solid upward face below the current block meets the given comparison. See [light](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Conditions#light).
+Succeeds if the number of blocks without a solid upward face below the current block meets the given [comparison](https://github.com/Lyinginbedmon/Reclamation/wiki/Position-Predicates#comparisons).
 
 ## current_weather
 * `weather`
@@ -90,7 +90,7 @@ Succeeds if the affected block meets the criteria of the block predicate. This i
 * `value`
 * `operation`
 
-Succeeds if the biome humidity at the block's position meets the given comparison. See [light](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Conditions#light).
+Succeeds if the biome humidity at the block's position meets the given [comparison](https://github.com/Lyinginbedmon/Reclamation/wiki/Position-Predicates#comparisons).
 
 ## is_replaceable
 
@@ -106,7 +106,7 @@ Succeeds if all faces of the block are solid (such as a block of stone or a barr
 * `threshold`
 * `type`
 
-Succeeds if the light level at the block meets a given value and comparison. Type can be "sky", "block", or "all". Operation can be "=" for equal values, "!=" for unequal values, ">" for greater values, ">=" for greater or equal values, "<" for lower values, or "<=" for equal or lower values. For example, for a condition that succeeds when the block light is at least 8, the condition would be written `{"id":"reclamation:light", "operation":">=", "threshold":8, "type":"block"}`.
+Succeeds if the light level at the block meets a given value and [comparison](https://github.com/Lyinginbedmon/Reclamation/wiki/Position-Predicates#comparisons). Type can be "sky", "block", or "all". For example, for a condition that succeeds when the block light is at least 8, the condition would be written `{"id":"reclamation:light", "operation":">=", "threshold":8, "type":"block"}`.
 
 ## macro
 * `macro(s)`
@@ -150,7 +150,7 @@ Similar to `uncovered`, succeeds if enough neighbouring blocks are non-replaceab
 * `value`
 * `operation`
 
-Succeeds if the biome temperature at the block's position meets the given comparison. See [light](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Conditions#light).
+Succeeds if the biome temperature at the block's position meets the given [comparison](https://github.com/Lyinginbedmon/Reclamation/wiki/Position-Predicates#comparisons).
 
 ## uncovered
 * `at_least`
