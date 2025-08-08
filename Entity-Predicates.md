@@ -8,4 +8,4 @@ One or more entity types, such as `"minecraft:pig"` or `"minecraft:enderman"`
 
 ## `tag(s)`
 
-One or more entity type tags, such as `"minecraft:raiders"` or `"minecraft:undead"`
+One or more entity type tags, such as `"#minecraft:raiders"` or `"#minecraft:undead"`
