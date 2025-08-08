@@ -11,7 +11,7 @@ The value is self-explanatory, it's the other half of the comparison against whi
 
 # Comparisons
 
-The `operation` field of a position predicate can be any standard operator value. These include:
+The `operation` field of a position predicate can be any standard comparison operator value. These include:
 * `=` for when the two values are equal
 * `!=` for when the two values aren't equal
 * `>` for when the coordinate value is greater than the target value
