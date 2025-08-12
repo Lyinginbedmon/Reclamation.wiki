@@ -7,6 +7,8 @@ Each of the following subcommands have three variations: get, set, and reset. `/
 
 This subcommand manages how many natural decay updates happen per ingame tick (of which there are 20 per second, given optimal conditions). Its value is 3 by default.
 
+Note: By virtue of Minecraft having 20 ticks per second, every integer of this setting constitutes an additional 20 decay ticks per ingame second. Every 10 decay rate is therefore another 200 decay ticks per second, every 100 another 2000, etc. etc. This means that the decay system can quickly cause significant lag if the rate is set too high.
+
 ## `/reclamation radius`
 
 This subcommand manages how far away from any given player a natural decay update can be. Its value is 50 blocks by default.
