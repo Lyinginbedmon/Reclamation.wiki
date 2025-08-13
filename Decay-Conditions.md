@@ -111,7 +111,7 @@ Succeeds if the light level at the block meets a given value and [comparison](ht
 ## macro
 * `macro(s)`
 
-Succeeds if all given macros are valid for the given block.
+Succeeds if all given [macros](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Library#decay-macro) are valid for the given block.
 
 ## near_entity
 * `bounds`
