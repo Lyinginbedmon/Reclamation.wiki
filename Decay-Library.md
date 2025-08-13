@@ -57,3 +57,6 @@ If unspecified, every block is treated as valid regardless its context or circum
 ## `function(s)`
 
 A set of one or more [decay functions](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Functions). These are applied to a given block in order, which can result in different effects depending on how they are ordered. For instance, the Fall function will prevent later functions from operating if it successfully makes the block fall, unless it was already on the ground.
+
+# Decay Macro
+A decay macro is identical in all respects to a regular decay entry, save that it lacks a chance value or calculation. It is used by other features to reduce the need to write the same things repeatedly or to collect behaviours together into centralised files (such as with placing ivy on a valid block face)
