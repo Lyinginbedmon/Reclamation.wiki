@@ -40,7 +40,7 @@ If there is space to fall through below the block, this function causes it to tu
 * `macro(s)`
 * `randomise`
 
-Applies the given macro to the block if possible. If multiple macros are provided, applies the first valid macro from the list. If `randomise` is set to true, also randomises the order of the macro list before testing.
+Applies the given [macro](https://github.com/Lyinginbedmon/Reclamation/wiki/Decay-Library#decay-macro) to the block if possible. If multiple macros are provided, applies the first valid macro from the list. If `randomise` is set to true, also randomises the order of the macro list before testing.
 
 ## randomise_blockstate_value
 * `properties`
